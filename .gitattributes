@@ -1,0 +1,8 @@
+# Preserve exported drawings, models and self-contained presentations byte for byte.
+*.html -text
+*.pdf binary
+*.dxf -text
+*.3dm binary
+*.png binary
+*.mp3 binary
+*.md text eol=lf
